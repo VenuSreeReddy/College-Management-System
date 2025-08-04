@@ -1,0 +1,42 @@
+[
+  {
+    "studentId": { "$oid": "64f001a1234567890abc1234" },
+    "total": 100000,
+    "paid": 70000
+  },
+  {
+    "studentId": { "$oid": "64f001b1234567890abc5678" },
+    "total": 90000,
+    "paid": 90000
+  },
+  {
+    "studentId": { "$oid": "64f001a1234567890abc7013" },
+    "total": 100000,
+    "paid": 70000
+  },
+  {
+    "studentId": { "$oid": "64f001b1234567890abc9247" },
+    "total": 90000,
+    "paid": 90000
+  },
+  {
+    "studentId": { "$oid": "64f001a1234567890abc9505" },
+    "total": 100000,
+    "paid": 70000
+  },
+  {
+    "studentId": { "$oid": "64f001b1234567890abc7111" },
+    "total": 90000,
+    "paid": 90000
+  },
+  {
+    "studentId": { "$oid": "64f001a1234567890abc5111" },
+    "total": 100000,
+    "paid": 70000
+  },
+  {
+    "studentId": { "$oid": "64f001b1234567890abc6974" },
+    "total": 90000,
+    "paid": 90000
+  }
+]

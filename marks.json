@@ -1,0 +1,42 @@
+[
+  {
+    "studentId": { "$oid": "64f001a1234567890abc1234" },
+    "internal": 18,
+    "external": 72
+  },
+  {
+    "studentId": { "$oid": "64f001b1234567890abc5678" },
+    "internal": 15,
+    "external": 66
+  },
+  {
+    "studentId": { "$oid": "64f001a1234567890abc7013" },
+    "internal": 13,
+    "external": 78
+  },
+  {
+    "studentId": { "$oid": "64f001b1234567890abc9247" },
+    "internal": 22,
+    "external": 82
+  },
+  {
+    "studentId": { "$oid": "64f001a1234567890abc9505" },
+    "internal": 27,
+    "external": 98
+  },
+  {
+    "studentId": { "$oid": "64f001b1234567890abc7111" },
+    "internal": 10,
+    "external": 66
+  },
+  {
+    "studentId": { "$oid": "64f001a1234567890abc5111" },
+    "internal": 17,
+    "external": 74
+  },
+  {
+    "studentId": { "$oid": "64f001b1234567890abc6974" },
+    "internal": 25,
+    "external": 75
+  }
+]

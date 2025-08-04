@@ -1,0 +1,12 @@
+[
+  {
+    "email": "admin@gmail.com",
+    "password": "$2a$10$dU1IlLUmpCPV1BhLCRxd0O3TVNlvNjBfmn0dx5V3asKbU05mLxKzO",
+    "role": "admin"
+  },
+  {
+    "email": "student1@gmail.com",
+    "password": "$2a$10$2t5Fg7YoB0Pdr6KbEJ6td.0YV6sZ5GEZJVOwjfTzM5l4wT9zSUT92",
+    "role": "student"
+  }
+]

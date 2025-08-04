@@ -1,0 +1,42 @@
+[
+  {
+    "studentId": { "$oid": "64f001a1234567890abc1234" },
+    "name": "Joshna",
+    "course": "CSE"
+  },
+  {
+    "studentId": { "$oid": "64f001b1234567890abc5678" },
+    "name": "Priya Sharma",
+    "course": "ECE"
+  },
+  {
+    "studentId": { "$oid": "64f001a1234567890abc7013" },
+    "name": "Ramesh",
+    "course": "IT"
+  },
+  {
+    "studentId": { "$oid": "64f001b1234567890abc9247" },
+    "name": "Arjun",
+    "course": "EEE"
+  },
+  {
+    "studentId": { "$oid": "64f001a1234567890abc9505" },
+    "name": "Janu",
+    "course": "Civil"
+  },
+  {
+    "studentId": { "$oid": "64f001b1234567890abc7111" },
+    "name": "Venu",
+    "course": "ECE"
+  },
+  {
+    "studentId": { "$oid": "64f001a1234567890abc5111" },
+    "name": "Tanuja",
+    "course": "Chemical"
+  },
+  {
+    "studentId": { "$oid": "64f001b1234567890abc6974" },
+    "name": "Jaya Sree",
+    "course": "Mechanical"
+  }
+]
